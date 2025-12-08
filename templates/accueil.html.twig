@@ -15,7 +15,7 @@
                     <p>{{ voiture.description }}</p>
                 </a>
                 <div>
-                    <a href="#"><img src="{{ asset('assets/icons/trash.png') }}" alt="Supprimer" /></a>
+                    <a href="{{ path('app_voiture_supprimer', {'id': voiture.id}) }}" onclick="return confirm('Êtes-vous sûr de vouloir supprimer cette voiture ?');"><img src="{{ asset('assets/icons/trash.png') }}" alt="Supprimer" /></a>
                 </div>
             </div>
             <div class="mini-car-icons">
