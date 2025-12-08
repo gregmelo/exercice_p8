@@ -32,6 +32,9 @@ class Voiture
     #[ORM\Column]
     private ?bool $manuelle = null;
 
+    #[ORM\Column(type: Types::TEXT, nullable: true)]
+    private ?string $descriptionDetaille = null;
+
     public function getId(): ?int
     {
         return $this->id;
@@ -105,6 +108,18 @@ class Voiture
     public function setManuelle(bool $manuelle): static
     {
         $this->manuelle = $manuelle;
+
+        return $this;
+    }
+
+    public function getDescriptionDetaille(): ?string
+    {
+        return $this->descriptionDetaille;
+    }
+
+    public function setDescriptionDetaille(?string $descriptionDetaille): static
+    {
+        $this->descriptionDetaille = $descriptionDetaille;
 
         return $this;
     }
