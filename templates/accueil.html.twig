@@ -12,7 +12,7 @@
             <div class="mini-car-title">
                 <a href="{{ path('app_voiture_detail', {'id': voiture.id}) }}">
                     <h3>{{ voiture.nom }}</h3>
-                    <p>{{ voiture.description }}</p>
+                    <p>{{ voiture.description|u.truncate(50, '...') }}</p>
                 </a>
                 <div>
                     <a href="{{ path('app_voiture_supprimer', {'id': voiture.id}) }}" onclick="return confirm('Êtes-vous sûr de vouloir supprimer cette voiture ?');"><img src="{{ asset('assets/icons/trash.png') }}" alt="Supprimer" /></a>

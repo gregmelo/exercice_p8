@@ -1,0 +1,52 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Ajouter une voiture - Véhicloc{% endblock %}
+
+{% block body %}
+<section id="add">
+    <a href="{{ path('app_accueil') }}">← Retour</a>
+    <h1>Ajouter une voiture</h1>
+    
+    {{ form_start(form) }}
+        <div class="input">
+            {{ form_label(form.nom) }}
+            {{ form_widget(form.nom) }}
+            {{ form_errors(form.nom) }}
+        </div>
+        
+        <div class="input">
+            {{ form_label(form.description) }}
+            {{ form_widget(form.description) }}
+            {{ form_errors(form.description) }}
+        </div>
+        
+        <div class="flex-input">
+            <div class="input">
+                {{ form_label(form.prixMensuel) }}
+                {{ form_widget(form.prixMensuel) }}
+                {{ form_errors(form.prixMensuel) }}
+            </div>
+            <div class="input">
+                {{ form_label(form.prixQuotidient) }}
+                {{ form_widget(form.prixQuotidient) }}
+                {{ form_errors(form.prixQuotidient) }}
+            </div>
+        </div>
+        
+        <div class="flex-input">
+            <div class="input">
+                {{ form_label(form.places) }}
+                {{ form_widget(form.places) }}
+                {{ form_errors(form.places) }}
+            </div>
+            <div class="input">
+                {{ form_label(form.manuelle) }}
+                {{ form_widget(form.manuelle) }}
+                {{ form_errors(form.manuelle) }}
+            </div>
+        </div>
+        
+        <button type="submit" class="btn-add">Ajouter</button>
+    {{ form_end(form) }}
+</section>
+{% endblock %}
