@@ -190,7 +190,7 @@ symfony console doctrine:migrations:migrate
 
 ## 👤 Auteur
 
-**Gregory Melo**
+**Gregory**
 
 ---
 
